@@ -1,0 +1,116 @@
+.first_pic{
+    height: 800px;
+    width: 635px;
+}
+.first_stage{
+    background-color:#f19ecfc7 ;
+}
+.primary_button:hover{ background-color: rgb(170, 255, 0);}
+.primary_button{padding: 10px 15px;
+    color: white;
+    background-color: hotpink;
+}
+.content_start{
+    display: flex;
+    margin-left: 150px;
+}
+.content_two{  margin-left: 700px;
+}
+
+.title_one{
+    margin-top: 100px;
+}
+.pink {
+    background-color:#defcfd;
+    height: 500px;
+    width: 450px;
+}
+.red{height: 500px;
+    width: 450px;
+    background-color:#ffc9e3;
+}
+.yellow{height: 500px;
+    width: 450px;
+    background-color:#e4ffc9 ;
+    text-decoration:underline;
+}
+.images{
+    margin-left: 165px;
+    display: flex;
+}
+
+.services{ display: flex;
+    margin-top: 150px;
+text-decoration: none;
+margin-left: 500px;
+margin-right: 500px;
+background-color: rgb(209, 245, 211);}
+
+.service_title:hover{ background-color: darkorange;
+border: 2px solid gray;}
+
+.deal{
+    margin-top: 150px;
+display: flex;
+margin-left: 200px;
+margin-right: 200px;
+padding-left: 300px;
+padding-right: 300px;
+background-color: #ffdede;
+}
+.sign_btn:hover{ background-color: #171816;}
+
+.sign_btn{ border: 1px solid #E55473;
+background-color: #E55473;
+color:white; padding: 10px 15px;
+margin-left: 10px;
+}
+
+.ig_part{
+margin-top: 100px;
+margin-left: 250px;
+margin-right: 250px;
+}
+
+.ig_content{ 
+    text-align: center;
+}
+
+.third_stage{
+    margin-top: 90px;
+    margin-left: 220px;
+    margin-right: 220px;
+}
+
+.third_stage{
+    position: relative;
+    display: inline-block;
+}
+.third_stage img {display: block;
+    width: 100%; 
+}
+.deal_rule{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: rgb(0, 0, 0);
+    font-size: 24px;
+    font-weight: bold;
+    text-shadow: 2px 2px 4px rgba(255, 231, 231, 0.5); 
+    pointer-events: none;}
+
+    .sub_btn{
+        color: white;
+background-color: #E55473;
+    }
+
+    .final_part{ color: #ffffff;
+        text-align: center;
+        margin-top: 65px;
+        background-color: black;
+    }
+    .title_shop{
+        color: #ee0000;
+    }
+   
